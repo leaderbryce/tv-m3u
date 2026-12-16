@@ -121,6 +121,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/hd/arte-hd-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "Arte.fr",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -150,6 +151,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/tmc-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "TMC.fr",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -163,6 +165,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/tfx-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "TFX.fr",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -174,6 +177,7 @@
     "logo": "https://upload.wikimedia.org/wikipedia/fr/thumb/1/1f/Ch%C3%A9rie_25_logo.svg/330px-Ch%C3%A9rie_25_logo.svg.png",
     "group": "TVFRANCE",
     "tvgId": "Cherie25.fr",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -185,6 +189,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/teva-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "Teva.fr",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -239,6 +244,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/c-star-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "CStar.fr",
+    "scrapUrl": "",
     "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/canalplus/cstar-dm.m3u8",
     "country": "FR"
   },
@@ -392,6 +398,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/france/tv5-monde-fr.png?raw=true",
     "group": "TVFRANCE",
     "tvgId": "",
+    "scrapUrl": "",
     "url": "",
     "country": "FR"
   },
@@ -540,7 +547,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/hbo-family-us.png?raw=true",
     "group": "TVUSA",
     "tvgId": "403783",
-    "url": "https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8",
+    "url": "",
     "country": "USA"
   },
   {
@@ -661,7 +668,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/hd/amc-hd-us.png?raw=true",
     "group": "TVUSA",
     "tvgId": "",
-    "url": "https://18f2fbf906cb473e8adbe37026e7e27f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Vizio_RushByAMC/playlist.m3u8",
+    "url": "",
     "country": "USA"
   },
   {
@@ -722,7 +729,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/ion-plus-us.png?raw=true",
     "group": "TVUSA",
     "tvgId": "399929",
-    "url": "https://wurlewscripps.global.transmit.live/hls/6994c4740198ca4590f9e0c0/v1/ion_ion_plus_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=378",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8",
     "country": "USA"
   },
   {
@@ -769,7 +776,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/cnbc-prime-neon-us.png?raw=true",
     "group": "TVUSA",
     "tvgId": "",
-    "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951244/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99951244",
+    "url": "",
     "country": "USA"
   },
   {
@@ -1209,7 +1216,7 @@
     "logo": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/adult-swim-us.png?raw=true",
     "group": "TVUSA",
     "tvgId": "409470",
-    "url": "https://raw.githubusercontent.com/insolencewillow/insolencetvgo/main/streams/aseast.us.m3u8",
+    "url": "",
     "country": "USA"
   },
   {
